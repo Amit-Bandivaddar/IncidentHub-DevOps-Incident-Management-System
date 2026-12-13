@@ -350,15 +350,16 @@ Note: there is no `GET /incidents/:id` endpoint — the detail page selects the 
 
 ## Screenshots
 
-> Placeholder screenshots — replace each path with a real capture of the running app, e.g. by saving images under a `docs/screenshots/` folder.
-
-| Screen | Placeholder |
+| Screen | Preview |
 |---|---|
 | Login page | ![Login](docs/screenshots/login.png) |
-| Dashboard (statistics + recent incidents) | ![Dashboard](docs/screenshots/dashboard.png) |
-| Incident list with search and filters | ![Incident list](docs/screenshots/incident-list.png) |
-| Create incident form | ![Create incident](docs/screenshots/create-incident.png) |
-| Incident detail — status workflow, assignment, comments, activity | ![Incident detail](docs/screenshots/incident-detail.png) |
+| Admin dashboard | ![Admin Dashboard](docs/screenshots/admin-dashboard.png) |
+| Developer dashboard | ![Developer Dashboard](docs/screenshots/developer-dashboard.png) |
+| Incident list with search and filters | ![Incident List](docs/screenshots/incident-list.png) |
+| Create incident form | ![Create Incident](docs/screenshots/create-incident.png) |
+| Incident details — status workflow, assignment, comments and activity | ![Incident Details](docs/screenshots/incident-details.png) |
+
+ 
 
 ---
 
